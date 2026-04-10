@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yug Travels | Premium Holidays & Car Rentals</title>
+  <meta name="description"
+    content="Explore the world with elegance. Premium tour packages and luxury car rentals tailored just for you.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Specific styles for cursor based on your JS */
+    .cursor-follower {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--gold-glow, #e9b649);
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: transform 0.2s ease, background 0.2s ease;
+      z-index: 99999;
+      mix-blend-mode: difference;
+    }
+  </style>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VDJLEY95C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-9VDJLEY95C');
+  </script>
+</head>
+
+<body>
+
+  <!-- Entry Modal Overlay -->
+  <div class="entry-modal-overlay" id="entryModal">
+    <div class="entry-modal">
+      <span class="modal-close" id="closeModal"
+        style="position:absolute; top:20px; right:20px; font-size: 24px; cursor: pointer; color: #fff;">&times;</span>
+      <h2>Welcome to Yug Travels</h2>
+      <p>Please enter your details to gain exclusive access to our premium tour packages and luxury car rentals.</p>
+
+      <form onsubmit="event.preventDefault(); document.getElementById('closeModal').click();">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" class="form-control" required placeholder="Enter Name">
+        </div>
+        <div style="margin-top: 30px;">
+          <button type="submit" class="btn-primary" style="width: 100%;">Enter Website</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <a href="index.html" class="logo">Yug<span>Travels</span></a>
+    <nav>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="tours.html">Tour Packages</a></li>
+        <li><a href="cars.html">Car Rental</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Cinematic Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="particles"></div>
+      <div class="hero-content">
+        <h1 class="reveal-text"><span>Explore The World</span><br><span>With Elegance</span></h1>
+        <p>Premium tour packages and luxury car rentals tailored just for you. Create unforgettable memories with Yug
+          Travels.</p>
+        <div style="display: flex; gap: 15px;">
+          <a href="tours.html" class="btn-primary">Discover Packages</a>
+          <a href="cars.html" class="btn-hard-outline">Rent a Car</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="hard-section animate-on-scroll">
+      <h2 style="text-align: center; font-size: 3rem; margin-bottom: 50px;" class="glitch-text"
+        data-text="Our Premium Services">Our Premium Services</h2>
+
+      <div class="hard-masonry-grid">
+        <!-- Tour Packages -->
+        <div class="hard-card service-card">
+          <div class="hard-badge">Exclusive</div>
+          <div class="hard-card-img-wrap">
+            <!-- Using unsplash as a fallback if the local image is missing -->
+            <img src="images/tours.png"
+              onerror="this.src='https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1000';"
+              alt="Exotic Mountain Tour Package" class="hard-card-img">
+          </div>
+          <div class="hard-card-content">
+            <h3>Custom Tour Packages</h3>
+            <p>From serene mountains to exotic beaches, discover worldwide destinations with our curated itineraries
+              designed for luxury and comfort.</p>
+            <div class="hard-bottom-row">
+              <a href="tours.html" class="btn-primary" style="padding: 10px 25px; font-size: 0.8rem;">Explore Tours</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Car Rentals -->
+        <div class="hard-card service-card">
+          <div class="hard-badge">Luxury Range</div>
+          <div class="hard-card-img-wrap">
+            <!-- Using unsplash as a fallback if the local image is missing -->
+            <img src="images/cars.png"
+              onerror="this.src='https://images.unsplash.com/photo-1503376760367-1234c9c646ae?auto=format&fit=crop&q=80&w=1000';"
+              alt="Luxury Car Rental" class="hard-card-img">
+          </div>
+          <div class="hard-card-content">
+            <h3>Luxury Car Rental</h3>
+            <p>Travel in style with our fleet of premium SUVs and sedans, available for self-drive or with a chauffeur,
+              guaranteeing comfort on every journey.</p>
+            <div class="hard-bottom-row">
+              <a href="cars.html" class="btn-primary" style="padding: 10px 25px; font-size: 0.8rem;">Rent a Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer
+    style="background: rgba(5,5,5,0.9); padding: 50px; text-align: center; border-top: 1px solid rgba(233, 182, 73, 0.2);">
+    <div class="footer-logo logo" style="margin-bottom: 20px;">Yug<span>Travels</span></div>
+    <div style="color: #aaa; margin-bottom: 30px;">
+      <p>contact@yugtravels.com | +91 98765 43210</p>
+    </div>
+    <p style="color: #555; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 2px;">&copy; 2026 Yug Travels.
+      All Rights Reserved.</p>
+  </footer>
+
+  <!-- Connect JS -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
